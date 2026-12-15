@@ -1,0 +1,15 @@
+transformers==5.27.1
+torch==2.12.1
+datasets==5.2.0
+huggingface_hub==2.4.0
+tokenizers==0.23.3
+safetensors==0.8.0
+sentencepiece==0.2.3
+numpy==2.4.4
+pandas==3.0.2
+matplotlib==3.10.8
+seaborn==0.13.2
+scikit-learn==1.8.0
+jupyter==1.1.1
+nbconvert==7.18.0
+ipykernel==7.3.0
