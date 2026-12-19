@@ -2,8 +2,6 @@
 
 **Attention, Encoder, Decoder, and Inference with Pretrained Hugging Face Models**
 
-This repository contains the complete implementation, from-scratch NumPy derivations, real-model inspections, visualizations, and empirical limitation benchmarks for **Practical Report 6 (PR 6)**. No model training or fine-tuning is performed — the goal is to open pretrained Transformer models from the Hugging Face Hub, verify their internal matrix equations against NumPy implementations, and measure their real-world strengths and limitations.
-
 ---
 
 ## Models & Dataset Used
@@ -101,9 +99,4 @@ DL_PR6/
 pip install -r requirements.txt
 jupyter notebook DL_PR6.ipynb
 ```
-*(In `transformers 5.27.1`, legacy `pipeline('translation_en_to_fr')` and `pipeline('summarization')` strings were removed from the registry, so Task 5.3 and Task 6.5 automatically fall back to `T5ForConditionalGeneration.generate()` with T5 prefixes for full compatibility across `transformers` v4 and v5.)*
-
 ---
-
-## Project Explanation Video
-Project explanation video intentionally excluded as instructed.
